@@ -16,7 +16,7 @@
 Mes projets, mon parcours et mes certificats sont sur mon **[portfolio](https://alicerocha07.github.io/portfolio/)** (en portugais).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3b5dc9?style=for-the-badge)](https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428/)
-[![E-mail](https://img.shields.io/badge/E--mail-b13e53?style=for-the-badge)](mailto:mariaarocha.acan@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-b13e53?style=for-the-badge)](mailto:mariaarocha.alcan@gmail.com)
 [![itch.io](https://img.shields.io/badge/itch.io-ef7d57?style=for-the-badge)](https://maria-alice-rocha.itch.io)
 
 ## À propos de moi
@@ -69,7 +69,7 @@ J'utilise aussi **Bitsy** pour créer des jeux sans programmer.
 
 Je suis ouverte à échanger sur des stages, des projets en équipe et, bien sûr, des jeux vidéo.
 
-- 📧 E-mail : [mariaarocha.acan@gmail.com](mailto:mariaarocha.acan@gmail.com)
+- 📧 E-mail : [mariaarocha.alcan@gmail.com](mailto:mariaarocha.alcan@gmail.com)
 - 💼 LinkedIn : [Maria Alice Rocha de Alcantara](https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428/)
 - 🕹️ itch.io : [maria-alice-rocha.itch.io](https://maria-alice-rocha.itch.io)
 

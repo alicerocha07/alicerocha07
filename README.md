@@ -7,7 +7,7 @@ Estudante do **1º período de Ciência da Computação** na [CESAR School](http
 Meus projetos, minha trajetória e meus certificados estão no meu **[portfólio](https://alicerocha07.github.io/portfolio/)**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3b5dc9?style=for-the-badge)](https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428/)
-[![E-mail](https://img.shields.io/badge/E--mail-b13e53?style=for-the-badge)](mailto:mariaarocha.acan@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-b13e53?style=for-the-badge)](mailto:mariaarocha.alcan@gmail.com)
 [![itch.io](https://img.shields.io/badge/itch.io-ef7d57?style=for-the-badge)](https://maria-alice-rocha.itch.io)
 
 ## Sobre mim
@@ -60,7 +60,7 @@ Também uso o **Bitsy** para criar jogos sem programar.
 
 Estou aberta a conversar sobre estágio, projetos em equipe e, claro, jogos.
 
-- 📧 E-mail: [mariaarocha.acan@gmail.com](mailto:mariaarocha.acan@gmail.com)
+- 📧 E-mail: [mariaarocha.alcan@gmail.com](mailto:mariaarocha.alcan@gmail.com)
 - 💼 LinkedIn: [Maria Alice Rocha de Alcantara](https://www.linkedin.com/in/maria-alice-rocha-de-alcantara-058291428/)
 - 🕹️ itch.io: [maria-alice-rocha.itch.io](https://maria-alice-rocha.itch.io)
 
