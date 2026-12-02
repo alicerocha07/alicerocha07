@@ -1,6 +1,4 @@
-<a href="https://alicerocha07.github.io/portfolio/">
-  <img src="https://alicerocha07.github.io/portfolio/img/mapa.svg" alt="Mapa em pixel art com ilhas que representam as áreas da computação que estou explorando" width="100%">
-</a>
+<p align="center"> <a href="https://alicerocha07.github.io/portfolio/"> <img src="https://raw.githubusercontent.com/alicerocha07/alicerocha07/main/banner.gif" alt="Animação em pixel art: um robozinho corre por uma placa de circuito, pega um bit no ar e pula em cima dos bugs, embaixo do título Maria Alice"> </a> </p> <p align="center"> 🌐 <strong>Português</strong> · <a href="https://github.com/alicerocha07/alicerocha07/blob/main/README.en.md">English</a> · <a href="https://github.com/alicerocha07/alicerocha07/blob/main/README.fr.md">Français</a> </p>
 
 # Oi, eu sou a Maria Alice
 
@@ -68,7 +66,4 @@ Estou aberta a conversar sobre estágio, projetos em equipe e, claro, jogos.
 
 ---
 
-<p align="center">
-  <img src="https://alicerocha07.github.io/portfolio/img/favicon.svg" width="32" alt="Robô em pixel art, o símbolo do meu portfólio"><br>
-  <sub>Construindo, experimentando e aprendendo.</sub>
-</p>
+<p align="center"> <img src="https://alicerocha07.github.io/portfolio/img/favicon.svg" width="32" alt="Robô em pixel art, o símbolo do meu portfólio"><br> <sub>Construindo, experimentando e aprendendo.</sub> </p>
